@@ -22,3 +22,37 @@ function addHomework() {
 
     input.value = "";
 }
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Buddy</title>
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>📚 STUDENT BUDDY</h1>
+    <p>Your daily study companion</p>
+
+    <div class="dashboard">
+
+        <h2>My Homework</h2>
+
+        <input
+            type="text"
+            id="homeworkInput"
+            placeholder="Enter your homework">
+
+        <button onclick="addHomework()">ADD</button>
+
+        <ul id="homeworkList"></ul>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
