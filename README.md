@@ -172,5 +172,63 @@ function saveTasks() {
 // Show saved tasks when app opens
 showTasks();
 
+input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid red;
+    background: #303030;
+    color: white;
+    box-sizing: border-box;
+}
+
+ul {
+    padding: 0;
+    list-style: none;
+}
+
+li {
+    background: #333333;
+    padding: 14px;
+    margin: 10px 0;
+    border-radius: 8px;
+    text-align: left;
+    cursor: pointer;
+}
+
+/* Main app background */
+body {
+    background-color: #101010;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Main heading */
+h1 {
+    color: #ff3030;
+    font-size: 30px;
+}
+
+/* Dashboard card */
+.dashboard {
+    background-color: #202020;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+/* Buttons */
+button {
+    background-color: #e60000;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 8px;
+    border-radius: 8px;
+    font-size: 16px;
+}
 
 
