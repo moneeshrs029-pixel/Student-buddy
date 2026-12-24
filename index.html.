@@ -1,0 +1,21 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Buddy</title>
+</head>
+
+<body>
+
+    <h1>STUDENT BUDDY</h1>
+
+    <p>Welcome to your study world!</p>
+
+    <h2>My Dashboard</h2>
+
+    <button>Homework</button>
+    <button>Timetable</button>
+    <button>My Notes</button>
+
+</body>
+</html>
