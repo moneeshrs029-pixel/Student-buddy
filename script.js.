@@ -56,3 +56,65 @@ function addHomework() {
 </body>
 </html>
 
+// Get saved homework or start with an empty list
+let tasks = JSON.parse(
+    localStorage.getItem("homework")
+) || [];
+
+// Display saved homework
+function showTasks() {
+
+    let list = document.getElementById("homeworkList");
+
+    list.innerHTML = "";
+
+    tasks.forEach(function(task, index) {
+
+        let li = document.createElement("li");
+
+        li.textContent = task;
+
+        li.onclick = function() {
+            tasks.splice(index, 1);
+            saveTasks();
+            showTasks();
+        };
+
+        list.appendChild(li);
+    });
+}
+
+// Add new homework
+function addHomework() {
+
+    let input = document.getElementById("homeworkInput");
+
+    let homework = input.value.trim();
+
+    if (homework === "") {
+        alert("Enter your homework!");
+        return;
+    }
+
+    tasks.push(homework);
+
+    saveTasks();
+
+    showTasks();
+
+    input.value = "";
+}
+
+// Save homework
+function saveTasks() {
+
+    localStorage.setItem(
+        "homework",
+        JSON.stringify(tasks)
+    );
+}
+
+// Show saved tasks when app opens
+showTasks();
+
+
