@@ -1,4 +1,4 @@
-
+class="dashboard
 <link rel="stylesheet" href="style.css">
 <!DOCTYPE html>
 <html>
@@ -49,6 +49,6 @@
 
 </body>
 </html>
-
+class="dashboard"
 
 
